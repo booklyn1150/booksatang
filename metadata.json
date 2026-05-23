@@ -1,0 +1,6 @@
+{
+  "name": "Personal Finance Tracker & AI Receipt Scanner",
+  "description": "จัดการบัญชีรายรับรายจ่ายส่วนบุคคล กำหนดงบประมาณ สรุปรายงานด้วยกราฟ และสแกนสลิป/ใบเสร็จอัตโนมัติด้วย AI พร้อมรองรับการใช้งานออฟไลน์",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
